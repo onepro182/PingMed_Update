@@ -1,0 +1,10 @@
+{
+  "name": "pingmed",
+  "version": "1.4.1",
+  "description": "PingMed — assistant médical IA portable pour médecins et chirurgiens",
+  "main": "main.js",
+  "keywords": [],
+  "author": "Jamal — 06 63 31 94 46",
+  "license": "UNLICENSED",
+  "productName": "PingMed"
+}
