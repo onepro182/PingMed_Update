@@ -1,6 +1,39 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "published": "2026-12-10",
-  "notes": "Premiere version portable Windows 64 bits.",
-  "files": []
+  "notes": "Modele local : dossier \"model\" a cote de l executable, telechargement du modele depuis l application (progression et verification d empreinte), detection d Ollama, bloc visible des l accueil quand aucun modele n est installe.",
+  "files": [
+    {
+      "path": "main.js",
+      "sha256": "75f3f101bcd26ec606db115dad10df28e0394c425f0fdad0a7d853dbdcd4097d"
+    },
+    {
+      "path": "preload.js",
+      "sha256": "7b454df74af2b902886232f62315ef11f9f6555826a54901ed0bf7dc77bc59e1"
+    },
+    {
+      "path": "package.json",
+      "sha256": "748fa7862e722cb046e195b3316524c205489c02375a03bf211dbe67be74c10c"
+    },
+    {
+      "path": "core/ai.js",
+      "sha256": "f1855b092b61b90194b3c73caa8379ca091b6e709c7e4b3fe6f30813ce207749"
+    },
+    {
+      "path": "core/local.js",
+      "sha256": "f0f4a53df86d42c39f56a83da9be6a1e94a47a11412079daed34f66fa33be5b9"
+    },
+    {
+      "path": "ui/js/app.js",
+      "sha256": "afb37fd874c7eb9230332b17943b31b3bdf8301fed192f741006d51f8496aebf"
+    },
+    {
+      "path": "ui/js/settings.js",
+      "sha256": "d1e49838fd27b59b04f1adab2230ea46e34e3678d72878753db27ca155f76df3"
+    },
+    {
+      "path": "ui/js/i18n.js",
+      "sha256": "540f0df8eac9dc657f19888e65d1ef798e638f56d3bd8b75ee4c26a4b884517e"
+    }
+  ]
 }
