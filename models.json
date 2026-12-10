@@ -1,0 +1,46 @@
+[
+  {
+    "id": "smolvlm2-2b",
+    "label": "SmolVLM2 2B",
+    "recommended": true,
+    "sizeBytes": 1705125856,
+    "why": "Leger et rapide. Lecture approximative des tableaux de biologie denses : a reserver aux images simples.",
+    "files": [
+      {
+        "name": "SmolVLM2-2.2B-Instruct-Q4_K_M.gguf",
+        "size": 1112602656,
+        "sha256": "0cf76814555b8665149075b74ab6b5c1d428ea1d3d01c1918c12012e8d7c9f58",
+        "url": "https://huggingface.co/ggml-org/SmolVLM2-2.2B-Instruct-GGUF/resolve/main/SmolVLM2-2.2B-Instruct-Q4_K_M.gguf"
+      },
+      {
+        "name": "mmproj-SmolVLM2-2.2B-Instruct-Q8_0.gguf",
+        "size": 592523200,
+        "sha256": "ae07ea1facd07dd3230c4483b63e8cda96c6944ad2481f33d531f79e892dd024",
+        "projector": true,
+        "url": "https://huggingface.co/ggml-org/SmolVLM2-2.2B-Instruct-GGUF/resolve/main/mmproj-SmolVLM2-2.2B-Instruct-Q8_0.gguf"
+      }
+    ]
+  },
+  {
+    "id": "qwen25vl-3b",
+    "label": "Qwen2.5-VL 3B",
+    "recommended": false,
+    "sizeBytes": 2774658784,
+    "why": "Meilleure lecture des tableaux de biologie et du texte arabe. Demande environ 4 Go de memoire.",
+    "files": [
+      {
+        "name": "Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+        "size": 1929901056,
+        "sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12",
+        "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/main/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf"
+      },
+      {
+        "name": "mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+        "size": 844757728,
+        "sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904",
+        "projector": true,
+        "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/main/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf"
+      }
+    ]
+  }
+]
