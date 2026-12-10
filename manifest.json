@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "published": "2026-12-10",
-  "notes": "Lecture locale des PDF numeriques (texte extrait sur le poste, pdf.js fourni), PDF scanne signale clairement, modele local inchange.",
+  "notes": "Section Administrateur (code 1506, mot de passe modifiable), paliers de modele selon le PC, filtre sante obligatoire, ecrans du medecin simplifies.",
   "files": [
     {
       "path": "main.js",
-      "sha256": "8682d521b68b3547ed5dae6a7c39fd282ecdb41817daab6c69bdf06c25eb5414"
+      "sha256": "d58a3a935f6c33f21b4889fc215de573980144e4dad85b7346e9b2f0e8587f37"
     },
     {
       "path": "preload.js",
@@ -13,7 +13,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "81c642b8900a4b60805b6b3fbccfcd1c598fb43e0f44cae84242b553f8681e5c"
+      "sha256": "a1270d3e0478a7bf68853cb3db13f07d94f05c02f7475ee4b58d2cbe9cab23d8"
     },
     {
       "path": "core/ai.js",
@@ -21,35 +21,63 @@
     },
     {
       "path": "core/local.js",
-      "sha256": "f0f4a53df86d42c39f56a83da9be6a1e94a47a11412079daed34f66fa33be5b9"
+      "sha256": "2541884f63194f9caa8962b09eb2f69c7ffea29ed0dc13f8b270abcd6d281930"
+    },
+    {
+      "path": "core/hw.js",
+      "sha256": "a72d9fc5411a2dd6fcf6f7cc2c9f0273513de3c70e7de4644153db8b8dc0ea28"
+    },
+    {
+      "path": "core/admin.js",
+      "sha256": "ac6926dea2844075b5afbdfba10c8a47317e46f68efc1aaaa75e634379c8ca86"
     },
     {
       "path": "core/pdftext.js",
       "sha256": "ddab3c817ab64a09742149196f14c0df294df6480f780c558b0b74bf3edea438"
     },
     {
+      "path": "core/store.js",
+      "sha256": "694790a716300575e78ddc7932b6d29e6e7cf6f816b11c049c46fb8b2c18836b"
+    },
+    {
+      "path": "core/updater.js",
+      "sha256": "56e6f2095746c8537dd70709c51c25e72216bc7e59589f1adbece813fb621c78"
+    },
+    {
+      "path": "core/license.js",
+      "sha256": "40c5d8d41d46a440530670d22a255e0a090ab3152a5c9a0580b3d2b8addb1f73"
+    },
+    {
+      "path": "core/modules.js",
+      "sha256": "b58bc3a033729a4d59788d010fcb187b7712c2e944f21f231c0f782d5da9b410"
+    },
+    {
       "path": "ui/js/app.js",
-      "sha256": "afb37fd874c7eb9230332b17943b31b3bdf8301fed192f741006d51f8496aebf"
+      "sha256": "ea6178a78adab68dac6e93985927f2636dc8cc7f1b3af2bf45034b675cd9f82c"
     },
     {
       "path": "ui/js/settings.js",
-      "sha256": "cb4319144e08c4b655a04137008cb94cde4f6fcdd5d3304320c31dbdd712894e"
+      "sha256": "3f88218fd3ffb88c21747fa13004925cd15b0a582c63261061730486e26b28ed"
     },
     {
       "path": "ui/js/i18n.js",
-      "sha256": "385b688774fa0395da287e5364f082762d3c393d7174d6cec0d0cf66de0ee964"
+      "sha256": "f93b31cd84c3c87721f5edef78fb4cdb2d36e1f96799d26c6dfd93d4296baaa7"
+    },
+    {
+      "path": "ui/js/guard.js",
+      "sha256": "e62bb3609e9365a91f16e3701a081d227e667bc6a401125ede69b2f7c79e2442"
     },
     {
       "path": "ui/js/documents.js",
-      "sha256": "e9f8f7be2eb369429518fe388e2c25361dcd48b135f52805b26f83896c09e789"
+      "sha256": "a6b2a152dc75a18e0c9b7cefa24a7179ac7c9255c5c7ac09a679a47212eb6684"
     },
     {
-      "path": "vendor/pdfjs/pdf.js",
-      "sha256": "978fd1b2d134a98e98966186a97777bebf87d8e770dadab1ece3687e21a5aa6c"
+      "path": "ui/js/bridge.js",
+      "sha256": "e430212cc363a93002978ec9897ead151a8b4efe72b052ea638ee92805248e4e"
     },
     {
-      "path": "vendor/pdfjs/pdf.worker.js",
-      "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
+      "path": "ui/js/views.js",
+      "sha256": "8b5e6e5eeec250ec50341dd059b0375f793f95fcfacf5da98a7c8aa3010c7d88"
     }
   ]
 }
