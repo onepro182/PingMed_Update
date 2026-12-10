@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "published": "2026-12-10",
-  "notes": "Nouveau logo PM avec trace de pouls : en-tete, ecran A propos, icone de fenetre et .ico. Rappel : section Administrateur, paliers de modele, filtre sante.",
+  "notes": "Mise a jour reparee (fichiers presents dans le depot), nouveau logo PM, depot des mises a jour dans la section Administrateur.",
   "files": [
     {
       "path": "main.js",
-      "sha256": "d58a3a935f6c33f21b4889fc215de573980144e4dad85b7346e9b2f0e8587f37"
+      "sha256": "5967fbd84c0e9970e27f4b4f6131c83e7245478000e7b819023a175bbb604a16"
     },
     {
       "path": "preload.js",
@@ -13,7 +13,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "f6a714f1409e4b2c0449754e415bfcb1a0bbf1d78cfab30ca9f940c44dc1c913"
+      "sha256": "1bd87c82a15a81ab77d5ee8bcbed59e27b16178df6eaa1666f02f2934b5cbe25"
     },
     {
       "path": "core/ai.js",
@@ -41,7 +41,7 @@
     },
     {
       "path": "core/updater.js",
-      "sha256": "56e6f2095746c8537dd70709c51c25e72216bc7e59589f1adbece813fb621c78"
+      "sha256": "5e1ec1b7a6a846505b884891dbe5ac48518c7665dc96378aa6fa427478bd49be"
     },
     {
       "path": "core/license.js",
@@ -57,11 +57,11 @@
     },
     {
       "path": "ui/js/settings.js",
-      "sha256": "3f88218fd3ffb88c21747fa13004925cd15b0a582c63261061730486e26b28ed"
+      "sha256": "a39b897ee1174f693762f64da4d20bf7da21c5e497f49c21595e98af813a79b5"
     },
     {
       "path": "ui/js/i18n.js",
-      "sha256": "f93b31cd84c3c87721f5edef78fb4cdb2d36e1f96799d26c6dfd93d4296baaa7"
+      "sha256": "44d6819add4ad263e4157dcd8ac65825000d7d8a16783ce23c1f13a245045e21"
     },
     {
       "path": "ui/js/guard.js",
