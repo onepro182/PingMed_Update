@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "published": "2026-12-10",
-  "notes": "Modele local : dossier \"model\" a cote de l executable, telechargement du modele depuis l application (progression et verification d empreinte), detection d Ollama, bloc visible des l accueil quand aucun modele n est installe.",
+  "notes": "Lecture locale des PDF numeriques (texte extrait sur le poste, pdf.js fourni), PDF scanne signale clairement, modele local inchange.",
   "files": [
     {
       "path": "main.js",
-      "sha256": "75f3f101bcd26ec606db115dad10df28e0394c425f0fdad0a7d853dbdcd4097d"
+      "sha256": "8682d521b68b3547ed5dae6a7c39fd282ecdb41817daab6c69bdf06c25eb5414"
     },
     {
       "path": "preload.js",
@@ -13,15 +13,19 @@
     },
     {
       "path": "package.json",
-      "sha256": "748fa7862e722cb046e195b3316524c205489c02375a03bf211dbe67be74c10c"
+      "sha256": "81c642b8900a4b60805b6b3fbccfcd1c598fb43e0f44cae84242b553f8681e5c"
     },
     {
       "path": "core/ai.js",
-      "sha256": "f1855b092b61b90194b3c73caa8379ca091b6e709c7e4b3fe6f30813ce207749"
+      "sha256": "725a8c4849e556ba09283eb63d4c13816df233fbde763cdb3d97fefa749ebf21"
     },
     {
       "path": "core/local.js",
       "sha256": "f0f4a53df86d42c39f56a83da9be6a1e94a47a11412079daed34f66fa33be5b9"
+    },
+    {
+      "path": "core/pdftext.js",
+      "sha256": "ddab3c817ab64a09742149196f14c0df294df6480f780c558b0b74bf3edea438"
     },
     {
       "path": "ui/js/app.js",
@@ -33,7 +37,19 @@
     },
     {
       "path": "ui/js/i18n.js",
-      "sha256": "540f0df8eac9dc657f19888e65d1ef798e638f56d3bd8b75ee4c26a4b884517e"
+      "sha256": "8afd21a631669b4193c4c37595b0332b962fbae17230d773d6d45234ce2347fe"
+    },
+    {
+      "path": "ui/js/documents.js",
+      "sha256": "e9f8f7be2eb369429518fe388e2c25361dcd48b135f52805b26f83896c09e789"
+    },
+    {
+      "path": "vendor/pdfjs/pdf.js",
+      "sha256": "978fd1b2d134a98e98966186a97777bebf87d8e770dadab1ece3687e21a5aa6c"
+    },
+    {
+      "path": "vendor/pdfjs/pdf.worker.js",
+      "sha256": "38cde5311957b86bc3669f93e7d2566de333a90055ed6635bef60d9bf00e96f2"
     }
   ]
 }
